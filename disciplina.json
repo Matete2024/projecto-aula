@@ -1,0 +1,7 @@
+{
+  "codigo": "INF601",
+  "nome": "Programação VI",
+  "semestre": 2,
+  "obrigatoria": true,
+  "topicos": ["Git e GitHub", "APIs REST", "JSON"]
+}
